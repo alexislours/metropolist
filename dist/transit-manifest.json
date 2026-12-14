@@ -1,7 +1,138 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-10-12T10:00:05.118Z",
+  "updatedAt": "2026-12-14T18:11:20.861Z",
   "datasets": [
+    {
+      "schemaVersion": 1,
+      "dataVersion": 202612141810,
+      "generatedAt": "2026-12-14T18:10:17.314Z",
+      "url": "https://github.com/alexislours/metropolist/releases/download/data-2026-12-14-1811/transit-v1-202612141810.store",
+      "byteSize": 9187328,
+      "sha256": "f3fc8567544c7f578e12aee96456a5e0e102d058a0151a6845ca7d25c37b1388",
+      "modelHash": "810415d7ecc9f7047d57a458ee46194e92c9e5f760a2c0d8b8aed78db2a3fa5e",
+      "counts": {
+        "lineStops": 102063,
+        "lines": 2012,
+        "routeVariants": 5841,
+        "stations": 15392,
+        "transfers": 13132
+      },
+      "changes": {
+        "delta": {
+          "linesAdded": 12,
+          "linesRemoved": 0,
+          "linesModified": 453,
+          "stationsAdded": 67,
+          "stationsRemoved": 18,
+          "stationsModified": 553,
+          "routeVariantsChanged": 1097,
+          "transfersChanged": 118
+        },
+        "highlights": [
+          {
+            "kind": "lineAdded",
+            "label": "TER",
+            "detail": "TER Hauts-de-France"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "TàD",
+            "detail": "TàD Montereau Ouest"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "TàD",
+            "detail": "TàD Montereau Nord"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "TàD",
+            "detail": "TàD Montereau Centre"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "TàD",
+            "detail": "TàD Montereau Sud"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "TàD",
+            "detail": "TàD Montereau Est"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "TàD",
+            "detail": "TàD Pays de Limours"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "6538",
+            "detail": "6538 Navette Estivale"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "219"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "314"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "Verte",
+            "detail": "Navette Verte"
+          },
+          {
+            "kind": "lineAdded",
+            "label": "426R"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Colombier",
+            "detail": "Pâture"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Carrefour des Chênes",
+            "detail": "Carrefour des Chênes / Barrachin"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Stains La Cerisaie",
+            "detail": "Stains la Cerisaie"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Rue de Châteaudun",
+            "detail": "Chateaudun"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Robespierre",
+            "detail": "Maison des Gardes / Robespierre"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Pré Lambesc - Gyf-sur-Yvette",
+            "detail": "gif sur yvette - pre lambesc"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Hôpital du Kremlin-Bicêtre",
+            "detail": "Hôpital du Kremlin-Bicêtre / Espace Culturel André Malraux"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Le Souchet",
+            "detail": "Stade"
+          }
+        ],
+        "summary": {
+          "en": "12 lines added, 67 stops added, 18 stops removed, 553 stops updated",
+          "fr": "12 lignes ajoutées, 67 arrêts ajoutés, 18 arrêts supprimés, 553 arrêts mis à jour"
+        }
+      }
+    },
     {
       "schemaVersion": 1,
       "dataVersion": 202610120959,
@@ -266,137 +397,6 @@
         "summary": {
           "en": "1 line removed, 14 stops added, 8 stops removed, 351 stops updated",
           "fr": "1 ligne supprimée, 14 arrêts ajoutés, 8 arrêts supprimés, 351 arrêts mis à jour"
-        }
-      }
-    },
-    {
-      "schemaVersion": 1,
-      "dataVersion": 202609280906,
-      "generatedAt": "2026-09-28T09:06:51.143Z",
-      "url": "https://github.com/alexislours/metropolist/releases/download/data-2026-09-28-0907/transit-v1-202609280906.store",
-      "byteSize": 9162752,
-      "sha256": "bba8ba356db503f42207232cc9c3449346732dfd3cef868a0e975217ce6d2bf8",
-      "modelHash": "810415d7ecc9f7047d57a458ee46194e92c9e5f760a2c0d8b8aed78db2a3fa5e",
-      "counts": {
-        "lineStops": 101937,
-        "lines": 2001,
-        "routeVariants": 5878,
-        "stations": 15325,
-        "transfers": 13072
-      },
-      "changes": {
-        "delta": {
-          "linesAdded": 1,
-          "linesRemoved": 0,
-          "linesModified": 68,
-          "stationsAdded": 15,
-          "stationsRemoved": 9,
-          "stationsModified": 394,
-          "routeVariantsChanged": 376,
-          "transfersChanged": 35
-        },
-        "highlights": [
-          {
-            "kind": "lineAdded",
-            "label": "TàD",
-            "detail": "TàD Vexin Est"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "André Lenôtre",
-            "detail": "Ecoquartier Woodi"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Lamirault",
-            "detail": "Collegien - Lamirault"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Collège de Vivonne",
-            "detail": "Collège Catherine de Vivonne"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Conflans-Sainte-Honorine",
-            "detail": "Conflans Sainte-Honorine"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Centre Commercial de l'Oseraie",
-            "detail": "Centre Commercial l'Oseraie"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "M.-C. Vaillant Couturier",
-            "detail": "Fontenay-sous-Bois"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Boulevard Pasteur",
-            "detail": "Ermont"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Rue du Professeur Calmette",
-            "detail": "Ermont"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Foch",
-            "detail": "Herblay-sur-Seine"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "La Chapelle",
-            "detail": "Ermont"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Kerautret - Salengro"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Gambetta"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Marceau"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Vauvenargues",
-            "detail": "Paris"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Place Nelson Mandela",
-            "detail": "Melun"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Racine",
-            "detail": "Orsay"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Mansart",
-            "detail": "Marly-le-Roi"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "La Butte",
-            "detail": "Perdreauville"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Vincent Bureau",
-            "detail": "Valenton"
-          }
-        ],
-        "summary": {
-          "en": "1 line added, 15 stops added, 9 stops removed, 394 stops updated",
-          "fr": "1 ligne ajoutée, 15 arrêts ajoutés, 9 arrêts supprimés, 394 arrêts mis à jour"
         }
       }
     }
