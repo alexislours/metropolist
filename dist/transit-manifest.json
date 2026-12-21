@@ -1,7 +1,135 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-14T18:11:20.861Z",
+  "updatedAt": "2026-12-21T09:55:06.974Z",
   "datasets": [
+    {
+      "schemaVersion": 1,
+      "dataVersion": 202612210954,
+      "generatedAt": "2026-12-21T09:54:17.518Z",
+      "url": "https://github.com/alexislours/metropolist/releases/download/data-2026-12-21-0955/transit-v1-202612210954.store",
+      "byteSize": 9211904,
+      "sha256": "3ed8c06d6cfa7b070d404e6962c86b37c32727802d1a525f189d4bfd5c2b56b8",
+      "modelHash": "810415d7ecc9f7047d57a458ee46194e92c9e5f760a2c0d8b8aed78db2a3fa5e",
+      "counts": {
+        "lineStops": 102389,
+        "lines": 2013,
+        "routeVariants": 5854,
+        "stations": 15393,
+        "transfers": 13123
+      },
+      "changes": {
+        "delta": {
+          "linesAdded": 1,
+          "linesRemoved": 0,
+          "linesModified": 19,
+          "stationsAdded": 11,
+          "stationsRemoved": 10,
+          "stationsModified": 94,
+          "routeVariantsChanged": 411,
+          "transfersChanged": 19
+        },
+        "highlights": [
+          {
+            "kind": "lineAdded",
+            "label": "357"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Place de la Cité",
+            "detail": "République / Place de la Cité"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Olof Palme (Avenue Olof Palme)",
+            "detail": "Olof Palme"
+          },
+          {
+            "kind": "stationRenamed",
+            "label": "Sainte-Radegonde",
+            "detail": "Feuillencourt / Sainte-Radegonde"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Val",
+            "detail": "Herblay-sur-Seine"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Jean Allemane",
+            "detail": "Herblay-sur-Seine"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Kerautret - Salengro",
+            "detail": "Romainville"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Charcot - Enghien",
+            "detail": "Enghien-les-Bains"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Lycée Camille Saint-Saëns",
+            "detail": "Deuil-la-Barre"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Collège E. du Chatelet",
+            "detail": "Deuil-la-Barre"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Grand Creilly",
+            "detail": "Lorrez-le-Bocage-Préaux"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "La Butte",
+            "detail": "Perdreauville"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Lions",
+            "detail": "Herblay-sur-Seine"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Quai du Génie",
+            "detail": "Herblay-sur-Seine"
+          },
+          {
+            "kind": "stationAdded",
+            "label": "Masséna",
+            "detail": "Villemomble"
+          },
+          {
+            "kind": "stationRemoved",
+            "label": "Place Jean Moulin"
+          },
+          {
+            "kind": "stationRemoved",
+            "label": "La Guépière"
+          },
+          {
+            "kind": "stationRemoved",
+            "label": "Foch"
+          },
+          {
+            "kind": "stationRemoved",
+            "label": "Aimée Lepercq"
+          },
+          {
+            "kind": "stationRemoved",
+            "label": "Saint-Exupéry"
+          }
+        ],
+        "summary": {
+          "en": "1 line added, 11 stops added, 10 stops removed, 94 stops updated",
+          "fr": "1 ligne ajoutée, 11 arrêts ajoutés, 10 arrêts supprimés, 94 arrêts mis à jour"
+        }
+      }
+    },
     {
       "schemaVersion": 1,
       "dataVersion": 202612141810,
@@ -264,139 +392,6 @@
         "summary": {
           "en": "29 stops added, 17 stops removed, 139 stops updated",
           "fr": "29 arrêts ajoutés, 17 arrêts supprimés, 139 arrêts mis à jour"
-        }
-      }
-    },
-    {
-      "schemaVersion": 1,
-      "dataVersion": 202610050948,
-      "generatedAt": "2026-10-05T09:48:20.087Z",
-      "url": "https://github.com/alexislours/metropolist/releases/download/data-2026-10-05-0949/transit-v1-202610050948.store",
-      "byteSize": 9166848,
-      "sha256": "e1dabc4c7972dad006a19535f6d49b09222e723047d74149686c9e56626e38ad",
-      "modelHash": "810415d7ecc9f7047d57a458ee46194e92c9e5f760a2c0d8b8aed78db2a3fa5e",
-      "counts": {
-        "lineStops": 101892,
-        "lines": 2000,
-        "routeVariants": 5872,
-        "stations": 15331,
-        "transfers": 13072
-      },
-      "changes": {
-        "delta": {
-          "linesAdded": 0,
-          "linesRemoved": 1,
-          "linesModified": 13,
-          "stationsAdded": 14,
-          "stationsRemoved": 8,
-          "stationsModified": 351,
-          "routeVariantsChanged": 248,
-          "transfersChanged": 12
-        },
-        "highlights": [
-          {
-            "kind": "lineRemoved",
-            "label": "1229"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Rond Point CD148 - CD17",
-            "detail": "Rond point CD148 - CD17"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Trou Grillon",
-            "detail": "Trou Grillon / Chemin de Brie"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Hôpital - Rue Bernard Février",
-            "detail": "Hôpital"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Mairie / Val d'Osne",
-            "detail": "Mairie / Val D'Osne"
-          },
-          {
-            "kind": "stationRenamed",
-            "label": "Aubervilliers - Pantin - Quatre Chemins",
-            "detail": "Aubervilliers-Pantin Quatre Chemins"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Val",
-            "detail": "Herblay-sur-Seine"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Yvette",
-            "detail": "Palaiseau"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Cent Marches",
-            "detail": "Igny"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Jean Allemane",
-            "detail": "Herblay-sur-Seine"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Clos de Villaine",
-            "detail": "Massy"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Olivier de Serres",
-            "detail": "Paris"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Boulevard Rose",
-            "detail": "Poissy"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Grande Ceinture",
-            "detail": "Poissy"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Grand Creilly",
-            "detail": "Lorrez-le-Bocage-Préaux"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Centre Commercial",
-            "detail": "Massy"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Lions",
-            "detail": "Herblay-sur-Seine"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Quai du Génie",
-            "detail": "Herblay-sur-Seine"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Route des Lacs",
-            "detail": "Paris"
-          },
-          {
-            "kind": "stationAdded",
-            "label": "Route de la Muette",
-            "detail": "Paris"
-          }
-        ],
-        "summary": {
-          "en": "1 line removed, 14 stops added, 8 stops removed, 351 stops updated",
-          "fr": "1 ligne supprimée, 14 arrêts ajoutés, 8 arrêts supprimés, 351 arrêts mis à jour"
         }
       }
     }
